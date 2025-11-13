@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap'); /* Import font 'Poppins' dari Google Fonts */
+
+*{
+    margin: 0; /* Hilangin jarak default semua elemen */
+    padding: 0; /* Hilangin padding default semua elemen */
+    box-sizing: border-box; /* Biar ukuran elemen tetap stabil walau ditambah padding/border */
+    text-decoration: none; /* Hilangin garis bawah di link */
+    border: none; /* Hilangin border default */
+    outline: none; /* Hilangin garis fokus */
+    font-family: 'Poppins', sans-serif; /* Gunakan font Poppins untuk semua elemen */
+}
+
+html{
+    font-size: 62.5%; /* 1rem = 10px (biar gampang hitung ukuran font) */
+    scroll-behavior: smooth; /* Biar animasi scroll pas klik menu jadi halus */
+}
+
+body{
+    width: 100%; /* Lebar penuh */
+    height: 100vh; /* Tinggi layar penuh */
+    overflow-x: hidden; /* Hilangin scroll ke samping */
+    background-color: black; /* Warna background hitam */
+    color: white; /* Warna teks putih */
+}
+
+header{
+    position: fixed; /* Header tetap di atas saat discroll */
+    top: 0; /* Nempel di bagian atas */
+    left: 0; /* Mulai dari sisi kiri */
+    width: 100%; /* Lebar penuh */
+    padding: 1rem 9%; /* Jarak dalam header */
+    background-color: rgb(0, 0, 0); /* Warna hitam */
+    filter: drop-shadow(10px); /* Tambahin efek bayangan */
+    display: flex; /* Biar isi header sejajar (logo dan menu) */
+    justify-content: space-between; /* Logo di kiri, menu di kanan */
+    align-items: center; /* Posisikan elemen tengah secara vertikal */
+    z-index: 100; /* Supaya header di atas elemen lain */
+    border-bottom: 1px solid white; /* Garis bawah putih di header */
+}
+
+.logo{
+    font-size: 3rem; /* Ukuran teks logo */
+    color: #93008c; /* Warna ungu */
+    font-weight: 800; /* Tebal font */
+    cursor: pointer; /* Ubah kursor jadi tangan */
+    transition: 0.5s ease; /* Efek transisi saat hover */
+}
+
+.logo:hover{
+    transform: scale(1.1); /* Perbesar sedikit logo saat dihover */
+}
+
+nav a{
+    font-size: 1.8rem; /* Ukuran teks link menu */
+    color: white; /* Warna teks putih */
+    margin-left: 4rem; /* Jarak antar link */
+    font-weight: 500; /* Ketebalan sedang */
+    transition: 0.3s ease; /* Efek transisi halus */
+    border-bottom: 3px solid transparent; /* Garis bawah transparan dulu */
+}
+
+nav a:hover,
+nav a.active{
+    color: #93008c; /* Ubah warna jadi ungu saat hover/aktif */
+    border-bottom: 3px solid #93008c; /* Muncul garis bawah ungu */
+}
+
+@media(max-width:995px){ /* Aturan untuk layar kecil (handphone/tablet) */
+    nav{
+        position: absolute; /* Ubah posisi jadi absolut */
+        display: none; /* Disembunyikan dulu */
+        top: 0;
+        right: 0;
+        width: 40%;
+        border-left: 3px solid #93008c; /* Garis kiri ungu */
+        border-bottom: 3px solid #93008c; /* Garis bawah ungu */
+        border-bottom-left-radius: 2rem; /* Sudut bawah kiri melengkung */
+        padding: 1rem solid; /* Jarak dalam menu */
+        background-color: #161616; /* Warna abu gelap */
+        border-top: 0.1rem solid rgba(0,0,0,0.1); /* Garis halus di atas */
+    }
+
+    nav.active{
+        display: block; /* Tampilkan menu saat aktif (biasanya lewat JS) */
+    }
+
+    nav a{
+        display: block; /* Link ditampilkan vertikal */
+        font-size: 2rem; /* Ukuran lebih besar */
+        margin: 3rem 0; /* Jarak antar link */
+    }
+
+    nav a:hover,
+    nav a.active{
+        padding: 1rem;
+        border-radius: 0.5rem; /* Sudut agak melengkung */
+        border-bottom: 0.5rem solid #93008c; /* Garis bawah lebih tebal */
+    }
+}
+
+section{
+    min-height: 100vh; /* Setiap section minimal setinggi layar */
+    padding: 5rem 9% 5rem; /* Ruang dalam atas-kiri-kanan-bawah */
+}
+
+.home{
+    display: flex; /* Elemen sejajar (gambar & teks) */
+    justify-content: center; /* Posisikan di tengah horizontal */
+    align-items: center; /* Posisikan di tengah vertikal */
+    gap: 8rem; /* Jarak antar elemen */
+    background-color: black; /* Background hitam */
+    padding: 100px; /* Jarak dalam */
+}
+
+.home .home-content h1{
+    font-size: 6rem; /* Ukuran besar untuk nama */
+    font-weight: 700; /* Tebal */
+    line-height: 1.3; /* Jarak antar baris */
+}
+
+span{
+    color: #870273; /* Warna ungu untuk teks span */
+}
+
+.home-content h3{
+    font-size: 4rem; /* Ukuran heading 3 besar */
+    margin-bottom: 1rem; /* Jarak bawah */
+    font-weight: 700; /* Tebal */
+}
+
+.home-content {
+    font-size: 1.6rem; /* Ukuran teks paragraf */
+}
+
+.p {
+    background: #080508; /* Warna background kotak profil/skill */
+    border-radius: 10px; /* Sudut melengkung */
+    border: 10px ; /* (tidak ada warna tapi tetap properti border) */
+    margin: 10px; /* Jarak luar */
+    padding: 10px; /* Jarak dalam */
+    transition: all 0.4s ease; /* Efek transisi halus */
+    backdrop-filter: blur(5px); /* Efek blur transparan */
+    cursor: pointer; /* Ganti kursor jadi tangan */
+}
+
+.p:hover {
+    transform: translateY(-10px); /* Naik sedikit saat hover */
+    border-color: red; /* Ganti warna border jadi merah */
+    box-shadow: 0 10px 30px #870273; /* Tambah bayangan ungu */
+}
+
+.home-img img{
+    position: relative; /* Posisi relatif untuk efek transisi */
+    width: 264px; /* Ukuran gambar */
+    border-radius: 50%; /* Biar jadi bulat */
+    box-shadow: 0 0 20px #870273; /* Efek bayangan ungu di sekeliling */
+    cursor: pointer; /* Kursor tangan */
+    transition: 0.2s linear; /* Efek halus saat hover */
+}
+
+.home-img img:hover{
+    font-size: 1.8rem; /* (tidak ada efek nyata, tapi tetap valid) */
+    font-weight: 500; /* (tidak berefek di gambar, tapi valid CSS) */
+}
+
+.social-icons{
+    border-top: 1px solid white; /* Garis putih di atas footer */
+    text-align: center; /* Semua isi tengah */
+    margin: 0px;
+    padding: 10px;
+}
+.social-icons a{
+    display: inline-flex; /* Biar ikon sejajar & rata tengah */
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    background-color: transparent; /* Latar transparan */
+    border: 0.2rem solid #870273; /* Garis ungu di sekitar ikon */
+    font-size: 2rem; /* Ukuran ikon */
+    border-radius: 50%; /* Biar bulat */
+    margin: 3rem 1.5rem 3rem 0; /* Jarak antar ikon */
+    transition: 0.3s ease; /* Efek hover halus */
+    color: #870273; /* Warna ikon ungu */
+}
+
+.social-icons a:hover{
+    color: black; /* Warna ikon jadi hitam */
+    transform: scale(1.3) translateY(-5px); /* Perbesar dan naik sedikit */
+    background-color: #870273; /* Latar jadi ungu */
+    box-shadow: 0  0 25px #870273; /* Tambah bayangan ungu */
+}
+
+.btn{
+    display: inline-block; /* Tampilkan sebagai tombol */
+    padding: 1rem 2.8rem; /* Ukuran tombol */
+    background-color: black; /* Warna dasar hitam */
+    border-radius: 4rem; /* Sudut melengkung besar */
+    font-size: 1.6rem; /* Ukuran teks */
+    color: #870273; /* Warna teks ungu */
+    letter-spacing: 0.3rem; /* Spasi antar huruf */
+    font-weight: 600; /* Tebal sedang */
+    border: 2px solid#870273; /* Garis ungu di sekitar tombol */
+    transition: 0.3s ease; /* Efek hover halus */
+    cursor: pointer; /* Kursor tangan */
+}
+
+.btn:hover{
+    transform: scale3d(1.03); /* Efek membesar */
+    background-color: #870273; /* Warna jadi ungu */
+    color: black; /* Teks jadi hitam */
+    box-shadow: 0 0 25px #870273; /* Efek bayangan ungu */
+}
+
+.typing-text{
+    font-size: 34px; /* Ukuran teks animasi */
+    font-weight: 600; /* Tebal */
+    min-width: 280px; /* Lebar minimal */
+}
+
+.typing-text span{
+    position: relative; /* Biar pseudo-element bisa diposisikan */
+}
+
+.typing-text span::before{
+    content: "software Developer"; /* Teks awal yang ditampilkan */
+    color: #870273; /* Warna ungu */
+    animation: words 20s infinite; /* Animasi ganti kata tiap 20 detik */
+}
+
+.typing-text span::after{
+    content: ""; /* Garis kedip seperti kursor */
+    background-color: black; /* Warna latar belakang */
+    position: absolute;
+    width: calc(100% + 8px); /* Lebar garis sesuai panjang teks */
+    height: 100%;
+    border-left: 3px solid black; /* Garis hitam (nanti berubah warna saat animasi) */
+    right: -8; /* Posisi di ujung kanan */
+    animation: cursor 0.6s infinite; /* Animasi kedipan */
+}
+
+@keyframes cursor{
+    to{
+        border-left: 3px solid #870273; /* Ubah warna kursor jadi ungu */
+    }
+}
+
+@keyframes words{
+    0%, 20%{
+        content: "Web Developer"; /* Ganti teks */
+    }
+    21%, 40%{
+        content: "Developer";
+    }
+    41%, 60%{
+        content: "Web Designer";
+    }
+    61%, 80%{
+        content: "Mahasiswa";
+    }
+    81%, 100%{
+        content: "Programer";
+    }
+}
+
+@media (max-width: 1000px){
+    .home{
+        gap: 4rem; /* Jarak antar elemen berkurang di layar kecil */
+    }
+}
+
+@media(max-width:995px){
+    .home{
+        flex-direction: column; /* Susun konten ke bawah */
+        margin: 5rem 4rem; /* Tambah jarak tepi */
+    }
+
+    .home .home-content h3{
+        font-size: 2.5rem; /* Ukuran heading lebih kecil */
+    }
+
+    .home-content h1{
+        font-size: 5rem; /* Ukuran nama lebih kecil */
+    }
+
+    .home-img img{
+        width: 70vw; /* Gambar menyesuaikan lebar layar */
+        margin-top: 4rem; /* Tambah jarak atas */
+    }
+}

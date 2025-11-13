@@ -1,0 +1,69 @@
+<!DOCTYPE html> <!-- Menandakan dokumen ini adalah file HTML5 -->
+<html lang="en"> <!-- Bahasa dokumen diatur ke English -->
+    
+<head>
+    <meta charset="UTF-8"> <!-- Menentukan karakter encoding supaya teks tampil dengan benar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Biar tampilan responsif di semua perangkat -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> <!-- Import ikon dari Font Awesome -->
+    <link rel="stylesheet" href="SayidFaraj_2511080087.css"> <!-- Menghubungkan file CSS eksternal -->
+    <title>Portfolio Website</title> <!-- Judul halaman yang muncul di tab browser -->
+</head>
+
+<body>
+    <!-- Bagian header berisi navigasi -->
+    <header>
+        <a href="#" class="logo">Sayid Faraj Al-Mundziri</a> <!-- Logo atau nama yang bisa diklik -->
+        <nav> <!-- Navigasi utama -->
+            <a href="#home"> Home</a> <!-- Link menuju ke bagian home -->
+            <a href="#profil" >profil</a> <!-- Link menuju ke bagian profil -->
+            <a href="#skill" >Skills</a> <!-- Link menuju ke bagian skill -->
+            <a href="#contact" >Contact</a> <!-- Link menuju ke bagian contact/footer -->
+        </nav>
+    </header>
+
+    <!-- Bagian utama halaman berisi konten home -->
+    <section class="home" id="home">
+        <div class="home-img"> <!-- Tempat untuk gambar profil -->
+            <img src="Sayid2.jpg"> <!-- Gambar utama di halaman home -->
+        </div>
+
+        <div class="home-content"> <!-- Bagian teks utama di halaman home -->
+            <h1>Halo Saya <span>Sayid</span></h1> <!-- Judul besar dengan nama -->
+            <h3 class="typing-text">Saya Adalah <span></span></h3> <!-- Teks animasi (biasanya diketik dinamis lewat JS) -->
+           
+            <!-- Bagian profil -->
+            <div class="p" id="profil"> <!-- Elemen dengan id profil, dipakai buat navigasi -->
+            <p>
+               <h3>Profil</h3> <!-- Judul bagian profil -->
+               perkenalkan nama saya sayid faraj almundziri <br> <!-- Penjelasan singkat tentang diri -->
+               saya adalah mahasiswa stikom el rahma jurusan <br>
+               informatika s1 cita-cita saya adalah menjadi programer <br>
+               full stak developer saya tinggal di bantarjati atas, Bogor utara,
+               kota Bogor.</p>
+            </div>
+            <br>
+    
+            <!-- Bagian skill -->
+            <div class="p" id="skill"> <!-- Elemen dengan id skill, untuk link navigasi -->
+            <p>
+            <i class="fa-solid fa-computer"></i> <!-- Ikon komputer dari Font Awesome -->
+            
+               <h3>Skills</h3> <!-- Judul bagian skill -->
+               HTML, CSS, JAVA SRIPT</p> <!-- Daftar kemampuan -->
+            </div>
+
+            <a href="https://www.youtube.com/" class="btn">Hire me</a> <!-- Tombol untuk diarahkan ke link eksternal -->
+        </div>
+    </section>
+
+    <!-- Bagian footer -->
+    <footer>
+        <div class="social-icons" id="contact"> <!-- Bagian kontak & sosial media -->
+            <P>&copy; 2025 SayidDevelop. All Right Reserved</P> <!-- Tulisan hak cipta -->
+            <a href="https://wa.me/qr/25BUNRYNSFV2B1"><i class="fa-brands fa-whatsapp"></i></a> <!-- Link ke WhatsApp -->
+            <a href="https://instagram.com/sayd_0111"><i class="fa-brands fa-instagram"></i></a> <!-- Link ke Instagram -->
+            <a href="https://tiktok.com/"><i class="fa-brands fa-tiktok"></i></a> <!-- Link ke TikTok -->
+        </div>
+    </footer>
+</body>
+</html>
